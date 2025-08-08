@@ -1,0 +1,10 @@
+name: PsychologicalGroups
+version: '1.0-SNAPSHOT'
+main: com.github.javanti.psychologicalGroups.PsychologicalGroups
+api-version: '1.21'
+commands:
+  pGroups:
+    permission: pgroups.command.admin
+permissions:
+  pgroups.command.admin:
+    default: op

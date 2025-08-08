@@ -1,0 +1,23 @@
+# интервал проверки различных эффектов в тиках (20 = 1 секунда)
+tick-interval:
+
+ #буст эффекты интервал для зараженного
+  boost-effects-interval: 36000
+
+  # горение вампира на солнце
+  burn-in-sun-interval: 20
+
+  # интервал проверки игроков рядом для социофоба
+  players-nerdy-interval: 20
+
+  # каждые сколько тиков рандомные эффекты появляются
+  random-negative-effects-interval: 18000
+
+  # проверка ночи интервал
+  check-is-night-interval: 20
+
+# радиус проверки игрока рядом
+players-nerdy-radius: 5
+
+# радиус проверки монстра рядом
+monsters-nerdy-radius: 5
